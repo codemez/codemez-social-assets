@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Caveat';src:url('node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2') format('woff2');font-weight:700;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;font-family:'Poppins',sans-serif;color:#0B1B3A;background:#fff}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F5F8FF}
+.logo{position:absolute;left:48px;top:34px;height:96px}
+.num{position:absolute;right:48px;top:60px;background:#0B1B3A;color:#fff;font-weight:700;font-size:26px;padding:8px 22px;border-radius:30px}
+.footer{position:absolute;bottom:40px;width:100%;text-align:center;font-weight:500;font-size:18px}
+.footer b{color:#2864E6;font-weight:500}
+.blob{position:absolute;border-radius:50%}
+/* cover */
+.kick{position:absolute;top:220px;left:72px;background:#FFD23F;font-weight:700;font-size:30px;padding:10px 26px;border-radius:14px;transform:rotate(-2deg)}
+.ctitle{position:absolute;top:310px;left:72px;right:72px;font-weight:700;font-size:112px;line-height:1.02;letter-spacing:-2px}
+.ctitle .blue{color:#2864E6}
+.csub{position:absolute;top:720px;left:72px;right:120px;font-weight:500;font-size:34px;line-height:1.35;color:#33415C}
+.xstack{position:absolute;right:70px;top:820px;width:420px}
+.xcard{background:#fff;border-radius:22px;box-shadow:0 12px 30px rgba(11,27,58,.12);padding:20px 24px;margin-bottom:16px;display:flex;align-items:center;gap:16px;font-weight:700;font-size:28px}
+.xcard i{font-style:normal;width:46px;height:46px;border-radius:50%;background:#E5383B;color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;flex:none}
+.swipe{position:absolute;left:72px;top:1090px;background:#2864E6;color:#fff;font-weight:700;font-size:38px;padding:20px 44px;border-radius:60px;box-shadow:0 10px 24px rgba(40,100,230,.3)}
+.aside{font-family:'Caveat';font-weight:700;color:#2864E6}
+/* mistake slides */
+.mno{position:absolute;top:170px;left:72px;font-weight:700;font-size:40px;color:#E5383B;letter-spacing:1px}
+.mtitle{position:absolute;top:230px;left:72px;right:72px;font-weight:700;font-size:70px;line-height:1.1;letter-spacing:-1px}
+.card{position:absolute;left:72px;right:72px;border-radius:30px;padding:34px 40px 34px 130px;font-size:34px;line-height:1.35;font-weight:500;box-shadow:0 12px 30px rgba(11,27,58,.08)}
+.card b{display:block;font-weight:700;font-size:30px;letter-spacing:1px;margin-bottom:6px}
+.card .ic{position:absolute;left:36px;top:36px;width:70px;height:70px;border-radius:50%;color:#fff;font-weight:700;font-size:40px;display:flex;align-items:center;justify-content:center}
+.bad{background:#FFECEC;border:3px solid #E5383B}.bad .ic{background:#E5383B}.bad b{color:#E5383B}
+.good{background:#E7F7EE;border:3px solid #1FA45B}.good .ic{background:#1FA45B}.good b{color:#1FA45B}
+.mock{position:absolute;left:72px;right:72px;background:#fff;border-radius:26px;box-shadow:0 12px 30px rgba(11,27,58,.10);padding:28px 34px}
+.mock .bar{display:flex;gap:10px;margin-bottom:18px}.mock .bar span{width:16px;height:16px;border-radius:50%;background:#E6ECF8}
+.row{display:flex;align-items:center;gap:18px;font-size:28px;font-weight:500;padding:12px 0;border-bottom:2px solid #EEF2FA}
+.row:last-child{border-bottom:none}
+.pillg{margin-left:auto;background:#1FA45B;color:#fff;font-weight:700;font-size:24px;padding:6px 18px;border-radius:20px}
+.pillr{margin-left:auto;background:#E5383B;color:#fff;font-weight:700;font-size:24px;padding:6px 18px;border-radius:20px}
+.pillb{margin-left:auto;background:#2864E6;color:#fff;font-weight:700;font-size:24px;padding:6px 18px;border-radius:20px}
+.tog{margin-left:auto;width:74px;height:40px;border-radius:20px;background:#1FA45B;position:relative}.tog:after{content:'';position:absolute;right:5px;top:5px;width:30px;height:30px;border-radius:50%;background:#fff}
+/* recap */
+.rtitle{position:absolute;top:190px;left:72px;right:72px;font-weight:700;font-size:76px;line-height:1.08;letter-spacing:-1px}
+.rlist{position:absolute;top:320px;left:72px;right:72px}
+.ritem{display:flex;gap:22px;align-items:center;background:#fff;border-radius:22px;padding:22px 28px;margin-bottom:18px;font-size:32px;font-weight:500;box-shadow:0 8px 22px rgba(11,27,58,.08)}
+.ritem i{font-style:normal;flex:none;width:52px;height:52px;border-radius:50%;background:#1FA45B;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:30px}
+.save{position:absolute;top:960px;left:72px;right:72px;text-align:center;font-weight:700;font-size:40px}
+.cta{position:absolute;top:1050px;left:50%;transform:translateX(-50%);background:#0B1B3A;color:#fff;font-weight:700;font-size:32px;padding:20px 30px 20px 40px;border-radius:60px;white-space:nowrap;display:flex;align-items:center;gap:20px}
+.cta span{background:#FFD23F;color:#0B1B3A;padding:10px 26px;border-radius:40px}
+</style></head>
+<body>
+
+<!-- 1 COVER -->
+<div class="s" id="s1">
+  <div class="blob" style="width:520px;height:520px;background:#E3ECFF;right:-180px;top:-200px"></div>
+  <div class="blob" style="width:360px;height:360px;background:#FFF3C4;left:-160px;bottom:60px"></div>
+  <img class="logo" src="codemez-logo.png">
+  <div class="num">1/6</div>
+  <div class="kick">Zoho CRM setup 🛠️</div>
+  <div class="ctitle">5 mistakes that make <span class="blue">Zoho CRM</span> fail</div>
+  <div class="csub">…and the simple fix for each one.</div>
+  <div class="xstack">
+    <div class="xcard"><i>✕</i>Messy Excel import</div>
+    <div class="xcard"><i>✕</i>No lead source</div>
+    <div class="xcard"><i>✕</i>Manual follow-ups</div>
+  </div>
+  <div class="swipe">Swipe →</div>
+  <div class="aside" style="position:absolute;left:80px;top:1195px;font-size:40px">(be honest: how many do you make? 😅)</div>
+  <div class="footer"><b>●</b> codemez.com • +91 88005 98521 • info@codemez.com</div>
+</div>
+
+<!-- 2 -->
+<div class="s" id="s2">
+  <img class="logo" src="codemez-logo.png"><div class="num">2/6</div>
+  <div class="mno">MISTAKE #1</div>
+  <div class="mtitle">Importing your old Excel as it is 📂</div>
+  <div class="card bad" style="top:430px"><div class="ic">✕</div><b>THE MISTAKE</b>Duplicates, blank phone numbers and old leads go straight into the new CRM.</div>
+  <div class="card good" style="top:680px"><div class="ic">✓</div><b>DO THIS INSTEAD</b>Clean the sheet first, then skip duplicates by email or phone during import.</div>
+  <div class="mock" style="top:960px">
+    <div class="bar"><span></span><span></span><span></span></div>
+    <div class="row">📥 Import Leads · Duplicate check<div class="pillg">Email ✓</div></div>
+    <div class="row">🔁 If duplicate found<div class="pillb">Skip</div></div>
+  </div>
+  <div class="footer"><b>●</b> codemez.com • +91 88005 98521 • info@codemez.com</div>
+</div>
+
+<!-- 3 -->
+<div class="s" id="s3">
+  <img class="logo" src="codemez-logo.png"><div class="num">3/6</div>
+  <div class="mno">MISTAKE #2</div>
+  <div class="mtitle">Not tracking where leads come from 🤷</div>
+  <div class="card bad" style="top:430px"><div class="ic">✕</div><b>THE MISTAKE</b>You spend on ads, IndiaMART and referrals, but can't tell which one brings sales.</div>
+  <div class="card good" style="top:680px"><div class="ic">✓</div><b>DO THIS INSTEAD</b>Make the Lead Source field mandatory, with your real channels as options.</div>
+  <div class="mock" style="top:960px">
+    <div class="bar"><span></span><span></span><span></span></div>
+    <div class="row">Lead Source *<div class="pillr">Required</div></div>
+    <div class="row">Google Ads · IndiaMART · Referral · Walk-in</div>
+  </div>
+  <div class="footer"><b>●</b> codemez.com • +91 88005 98521 • info@codemez.com</div>
+</div>
+
+<!-- 4 -->
+<div class="s" id="s4">
+  <img class="logo" src="codemez-logo.png"><div class="num">4/6</div>
+  <div class="mno">MISTAKE #3</div>
+  <div class="mtitle">Follow-ups living in people's heads 🧠</div>
+  <div class="card bad" style="top:430px"><div class="ic">✕</div><b>THE MISTAKE</b>"I'll call them Monday." Monday comes, and the lead is forgotten.</div>
+  <div class="card good" style="top:680px"><div class="ic">✓</div><b>DO THIS INSTEAD</b>Set a workflow rule that creates a follow-up task for every new lead, automatically.</div>
+  <div class="mock" style="top:960px">
+    <div class="bar"><span></span><span></span><span></span></div>
+    <div class="row">⚙️ Workflow: When a lead is created<div class="tog"></div></div>
+    <div class="row">✅ Create task: "Call back" · Due in 1 day</div>
+  </div>
+  <div class="footer"><b>●</b> codemez.com • +91 88005 98521 • info@codemez.com</div>
+</div>
+
+<!-- 5 -->
+<div class="s" id="s5">
+  <img class="logo" src="codemez-logo.png"><div class="num">5/6</div>
+  <div class="mno" style="top:180px">MISTAKES #4 &amp; #5</div>
+  <div class="card bad" style="top:240px;padding-top:28px;padding-bottom:28px"><div class="ic" style="top:30px">✕</div><b>#4 · 50 CUSTOM FIELDS ON DAY ONE</b>Long forms that nobody fills in.</div>
+  <div class="card good" style="top:420px;padding-top:28px;padding-bottom:28px"><div class="ic" style="top:30px">✓</div><b>INSTEAD</b>Start with the fields you really use. Add more later.</div>
+  <div class="card bad" style="top:680px;padding-top:28px;padding-bottom:28px"><div class="ic" style="top:30px">✕</div><b>#5 · NO TEAM TRAINING</b>The team goes back to WhatsApp and Excel.</div>
+  <div class="card good" style="top:915px;padding-top:28px;padding-bottom:28px"><div class="ic" style="top:30px">✓</div><b>INSTEAD</b>Train every user, and set roles so each person sees the right data.</div>
+  <div class="footer"><b>●</b> codemez.com • +91 88005 98521 • info@codemez.com</div>
+</div>
+
+<!-- 6 RECAP -->
+<div class="s" id="s6">
+  <div class="blob" style="width:460px;height:460px;background:#E3ECFF;right:-170px;bottom:-140px"></div>
+  <img class="logo" src="codemez-logo.png"><div class="num">6/6</div>
+  <div class="rtitle">Your Zoho CRM checklist</div>
+  <div class="rlist">
+    <div class="ritem"><i>✓</i>Clean data, skip duplicates on import</div>
+    <div class="ritem"><i>✓</i>Make Lead Source mandatory</div>
+    <div class="ritem"><i>✓</i>Auto-create follow-up tasks</div>
+    <div class="ritem"><i>✓</i>Keep fields lean at the start</div>
+    <div class="ritem"><i>✓</i>Train the team, set roles</div>
+  </div>
+  <div class="save">Save this 📌 Share with your sales team</div>
+  <div class="cta">Need it set up right? <span>Call +91 88005 98521</span></div>
+  <div class="footer"><b>●</b> codemez.com • +91 88005 98521 • info@codemez.com</div>
+</div>
+</body></html>
